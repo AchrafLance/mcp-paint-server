@@ -1,0 +1,16 @@
+{
+  "name": "mcp-paint-server",
+  "version": "1.0.0",
+  "description": "🎨 MCP server that lets AI draw images and control MS Paint — a hands-on MCP tutorial",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js",
+    "demo": "node demo-house.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.16.0",
+    "canvas": "^3.2.3"
+  }
+}
